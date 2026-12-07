@@ -14,7 +14,14 @@ An end-to-end Agentic Hybrid RAG & Observability Platform built with LangGraph, 
 * Observability & Telemetry: Logs per-node latency, routing decisions, retry counts, and quality pass rates into a persistent SQLite store exposed via REST endpoints and a live Streamlit dashboard.
 
 ---
+## 📸 Live Demo & Observability
 
+### Enterprise Knowledge Assistant (Hybrid RAG + Citations)
+![Enterprise Knowledge Assistant Demo](images/assistant-demo.png)
+
+### System Telemetry & Quality Observability Dashboard
+![Observability Dashboard Demo](images/observability-dashboard.png)
+---
 ## Project Structure
 
 `text
