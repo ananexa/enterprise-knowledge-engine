@@ -1,0 +1,2 @@
+Enterprise Knowledge Engine supports hybrid search combining Qdrant dense vectors and BM25 keyword matching,
+followed by BGE cross-encoder reranking.

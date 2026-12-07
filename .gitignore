@@ -1,0 +1,24 @@
+# Environment & Secrets
+.env
+.venv/
+venv/
+env/
+
+# Python cache
+pycache/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local Databases & Processed Data
+data/processed/
+*.db
+*.sqlite
+*.sqlite3
+*.pkl
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
